@@ -1,4 +1,4 @@
-namespace netdemoTarea3.Models
+namespace netdemoTarea4.Models
 {
     public class Item
     {
@@ -7,6 +7,8 @@ namespace netdemoTarea3.Models
         public string Peso { get; set; } = string.Empty;
         public int EdadPromedio { get; set; }
         public string ImagenUrl { get; set; } = string.Empty;
+        public string Categoria { get; set; } = string.Empty;
+
     }
 }
 

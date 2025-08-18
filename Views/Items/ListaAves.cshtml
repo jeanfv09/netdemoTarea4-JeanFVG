@@ -1,4 +1,4 @@
-@model List<netdemoTarea3.Models.Item>
+@model List<netdemoTarea4.Models.Item>
 
 @{
     ViewData["Title"] = "Lista de Aves";
@@ -68,6 +68,15 @@
         background: #ffcc00;
         color: black;
     }
+    .categoria {
+        margin: 5px 10px;
+        font-size: 13px;
+        background-color: #415a77;
+        display: inline-block;
+        padding: 3px 8px;
+        border-radius: 6px;
+        color: #fff;
+    }
 </style>
 
 <h1>Lista de Aves</h1>
@@ -97,6 +106,7 @@
                     <p><strong>Tamaño:</strong> ${item.Tamaño}</p>
                     <p><strong>Peso:</strong> ${item.Peso}</p>
                     <p><strong>Edad promedio:</strong> ${item.EdadPromedio} años</p>
+                    <span class="categoria">${item.Categoria}</span>
                 </div>
             `;
         });
@@ -116,6 +126,7 @@
 
     mostrarPagina(1);
 </script>
+
 
 
 
